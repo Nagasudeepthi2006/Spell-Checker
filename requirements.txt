@@ -1,0 +1,2 @@
+# Spell Checker - No external dependencies required
+# Python 3.7+ recommended
